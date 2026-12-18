@@ -150,7 +150,12 @@ a{color:inherit}
   width:40px;height:40px;border-radius:10px;background:#fbfcfa;
   display:grid;place-items:center;overflow:hidden;flex-shrink:0;
 }
-.brand-mark img{width:58px;max-width:none;clip-path:inset(0 0 38% 0);transform:translateY(5px)}
+.brand-mark i{
+  width:26px;height:26px;display:block;
+  background:url(logo.png) no-repeat;
+  background-size:54.9px 54.9px;
+  background-position:-14.4px -6.65px; /* crops the shield only, centred */
+}
 .brand-name{font-weight:700;font-size:16px;letter-spacing:-.01em;line-height:1.15}
 .brand-name small{display:block;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
 .nav-links{display:flex;align-items:center;gap:32px;list-style:none}
@@ -446,7 +451,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px}
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="#top" class="brand" aria-label="Guile Digital Security home">
-      <span class="brand-mark"><img src="logo.png" alt=""></span>
+      <span class="brand-mark"><i></i></span>
       <span class="brand-name">Guile Digital<small>Security</small></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
@@ -760,7 +765,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px}
   <div class="wrap foot">
     <div>
       <a href="#top" class="brand" style="margin-bottom:14px">
-        <span class="brand-mark"><img src="logo.png" alt=""></span>
+        <span class="brand-mark"><i></i></span>
         <span class="brand-name">Guile Digital<small>Security</small></span>
       </a>
       <p class="compliance">Aligning small business operations with CIS Benchmarks &amp; NIST guidelines.</p>
